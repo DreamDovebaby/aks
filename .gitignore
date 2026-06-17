@@ -1,0 +1,10 @@
+venv/
+chroma_db/
+.env
+__pycache__/
+*.pyc
+*.pyo
+data/ticket_seq.txt
+.DS_Store
+Thumbs.db
+.claude/

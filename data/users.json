@@ -1,0 +1,39 @@
+{
+  "3-1-501": {
+    "name": "张三",
+    "room": "3号楼1单元501",
+    "property_fee_due": 1260.00,
+    "water_fee_due": 85.50,
+    "electric_fee_due": 210.30,
+    "parking_spot": "A区88号",
+    "parking_fee_due": 450.00,
+    "recent_tickets": [
+      {"id": "REP-20260615-001", "status": "处理中", "desc": "客厅墙面渗水"}
+    ],
+    "move_in_date": "2023-05-01"
+  },
+  "5-2-1203": {
+    "name": "李阿姨",
+    "room": "5号楼2单元1203",
+    "property_fee_due": 0,
+    "water_fee_due": 32.00,
+    "electric_fee_due": 156.80,
+    "parking_spot": "B区12号",
+    "parking_fee_due": 150.00,
+    "recent_tickets": [],
+    "move_in_date": "2021-09-15"
+  },
+  "8-1-702": {
+    "name": "王先生",
+    "room": "8号楼1单元702",
+    "property_fee_due": 2520.00,
+    "water_fee_due": 0,
+    "electric_fee_due": 0,
+    "parking_spot": null,
+    "parking_fee_due": 0,
+    "recent_tickets": [
+      {"id": "REP-20260610-003", "status": "已完成", "desc": "空调不制冷"}
+    ],
+    "move_in_date": "2024-01-20"
+  }
+}
